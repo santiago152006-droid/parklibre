@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "ParkLibre (ventana)",
+            "request": "launch",
+            "mainClass": "parklibre.App",
+            "cwd": "${workspaceFolder}"
+        },
+        {
+            "type": "java",
+            "name": "Casos de prueba (consola)",
+            "request": "launch",
+            "mainClass": "parklibre.pruebas.CasosDePrueba",
+            "cwd": "${workspaceFolder}"
+        }
+    ]
+}

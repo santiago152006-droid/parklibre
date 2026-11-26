@@ -1,0 +1,10 @@
+# compilados
+bin/
+*.class
+
+# bases de datos locales (se crean al ejecutar)
+*.db
+
+# sistema operativo
+.DS_Store
+Thumbs.db

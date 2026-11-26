@@ -135,5 +135,5 @@ Para los siguientes commits configure su nombre y correo de GitHub:
 
 ```
 git config user.name "Santiago Rodriguez"
-git config user.email "su-correo@ejemplo.com"
+git config user.email "santiago152006@egmail.com"
 ```
